@@ -1,4 +1,4 @@
-# Arduino Obstacle Avoiding Robot
+# Smart Robot
 
 ## Project Overview
 An autonomous robot that detects obstacles and changes its direction automatically.
