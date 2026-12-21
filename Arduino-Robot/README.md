@@ -1,7 +1,7 @@
 # Smart Robot
 
 ## Project Overview
-An autonomous robot that detects obstacles and changes its direction automatically.
+An autonomous robot that detects obstacles and changes its direction based on voice control and Bluetooth control.
 
 ## Components Used
 - Arduino UNO
