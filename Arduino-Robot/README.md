@@ -55,8 +55,6 @@ In Bluetooth and voice control modes, the robot receives commands from a smartph
 - Arduino source code
 - Circuit diagram
 - Hardware photographs
-- Testing results
-
 ## Applications
 - Robotics and automation
 - Educational robotics
